@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ethnus | Registration</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="brand">
+            <img src="ethnus_logo.jpeg" alt="Ethnus" />
+            <div>
+                <h1>Ethnus</h1>
+                <span>Explore • Expand • Enrich</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card" id="register">
+            <h2>Create Account</h2>
+
+            <div class="stepper">
+                <div class="bar">
+                    <div id="stepFill"></div>
+                </div>
+            </div>
+
+            <form id="regForm">
+                <!-- STEP 1 -->
+                <fieldset data-step="1">
+                    <input id="fullName" placeholder="Full Name" required />
+                    <input id="phone" placeholder="Phone (+91)" required />
+                    <input id="email" type="email" placeholder="Email" required />
+                    <input id="password" type="password" placeholder="Password" required />
+                    <select id="role" required>
+                        <option value="">I am a…</option>
+                        <option>Student</option>
+                        <option>Working Professional</option>
+                    </select>
+                    <button type="button" id="next1">Continue</button>
+                </fieldset>
+
+                <!-- STEP 2 -->
+                <fieldset data-step="2" class="hidden">
+                    <select id="track" required>
+                        <option value="">Choose Track</option>
+                        <option>Cloud</option>
+                        <option>Full Stack</option>
+                        <option>Cyber Security</option>
+                        <option>Data / AI</option>
+                    </select>
+                    <input id="location" placeholder="City (e.g. Bengaluru)" required />
+                    <select id="experience" required>
+                        <option value="">Experience</option>
+                        <option>0–1 years</option>
+                        <option>1–3 years</option>
+                        <option>3–7 years</option>
+                    </select>
+                    <label class="check">
+                        <input type="checkbox" id="agree" /> I agree to the Terms & Privacy Policy
+                    </label>
+                    <div class="actions">
+                        <button type="button" id="back2">Back</button>
+                        <button type="button" id="next2">Send verification code</button>
+                    </div>
+                </fieldset>
+
+                <!-- STEP 3 -->
+                <fieldset data-step="3" class="hidden">
+                    <div id="otpNotice" class="notice"></div>
+                    <input id="otp" placeholder="Enter 6-digit OTP" required />
+                    <div class="actions">
+                        <button type="button" id="back3">Back</button>
+                        <button type="submit">Create Account</button>
+                    </div>
+                </fieldset>
+            </form>
+
+            <div id="toast" class="toast hidden"></div>
+        </section>
+
+        <section id="login" class="card">
+            <h2>Login</h2>
+            <form id="loginForm">
+                <input id="loginEmail" type="email" placeholder="Email" required />
+                <input id="loginPassword" type="password" placeholder="Password" required />
+                <button type="submit">Login</button>
+            </form>
+            <div id="loginHint"></div>
+        </section>
+    </main>
+
+    <footer>Demo only • Frontend-only portfolio project</footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
